@@ -119,6 +119,6 @@ npm start
 ---
 
 ## 7. Presentation Video
-> *Replace `YOUR_VIDEO_URL_HERE` below with your uploaded YouTube / Google Drive / Panopto video link.*
+> https://drive.google.com/file/d/12-dZ_qT6-Zj5Y4BQ4G3xFmTKnwrOaO-J/view?usp=sharing
 
 [![TableFlow - KOSPI Presentation Video](https://via.placeholder.com/640x360.png?text=TableFlow+Presentation+Video)](https://[drive.google.com/file/d/12-dZ_qT6-Zj5Y4BQ4G3xFmTKnwrOaO-J/view?usp=sharing])
